@@ -1,0 +1,279 @@
+/* 기본 세팅 */
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #333;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: block;
+}
+img {
+  border: 0;
+  vertical-align: middle;
+}
+
+/* 전체 레이아웃 */
+.wrap {
+  width: 1200px;
+  margin: 0 auto;
+}
+/* 헤더 */
+.header {
+  display: flex;
+  position: relative;
+  width: 100%;
+  height: 100px;
+  background-color: aliceblue;
+}
+/* 로고 */
+.logo {
+  width: 200px;
+  height: 100%;
+  padding: 30px 10px;
+  background-color: rgb(180, 214, 255);
+}
+.logo img {
+  width: 100%;
+}
+/* 메뉴 (영역) */
+.menu {
+  position: relative;
+  width: calc(100% - 200px);
+}
+/* 메인메뉴 */
+.navi {
+  display: flex;
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  width: 500px;
+  background-color: rgb(180, 214, 255);
+}
+.navi > li {
+  position: relative;
+  width: calc(100% / 4);
+  text-align: center;
+}
+.navi > li > a {
+  padding: 10px 0;
+}
+.navi > li:hover > a {
+  background-color: rgb(114, 178, 255);
+}
+/* 서브메뉴 */
+.sub-menu {
+  display: none;
+  width: 100%;
+  position: absolute;
+  top: 42.47px;
+  left: 0;
+  background-color: rgb(228, 237, 255);
+  z-index: 1;
+}
+.sub-menu > li > a {
+  padding: 10px 0;
+}
+.sub-menu > li:hover > a {
+  background-color: rgb(185, 208, 255);
+}
+/* 메인메뉴 호버시 서브메뉴 보이게 */
+.navi > li:hover .sub-menu {
+  display: block;
+}
+
+/* 메인 */
+.main {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+/* 이미지 슬라이드 */
+.img-slide {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+.img-slide a {
+  position: relative;
+}
+.img-slide a img {
+  width: 100%;
+}
+.img-slide span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  font-size: 24px;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* contents */
+.contents {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 200px;
+}
+
+/* tabmenu */
+.tabmenu {
+  position: relative;
+  display: flex;
+  width: 400px;
+  height: 100%;
+  padding-inline: 0 10px;
+  background-color: aliceblue;
+}
+.tabmenu > li {
+  position: absolute;
+  width: 100%;
+}
+/* 공지사항, 갤러리 제목 */
+.tabmenu > li > a {
+  position: relative;
+  width: 100px;
+  padding: 5px 0;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+}
+/* 갤러리 제목만 */
+.tabmenu > li:last-child > a {
+  /* position: absolute; */
+  left: 100px;
+}
+/* 공지사항, 갤러리 공통 */
+.tabmenu > li > div {
+  display: none;
+  position: absolute;
+  top: 32.48px;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(212, 239, 255);
+}
+/* 공지사항 영역 */
+.notice li a {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+}
+.notice li:nth-child(odd) a {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+.notice li:hover a {
+  font-weight: bold;
+}
+/* 갤러리 영역 */
+.gallery > ul {
+  display: flex;
+  gap: 10px;
+  /* justify-content: space-around; */
+}
+.gallery > ul > li {
+  width: calc(100% / 3);
+}
+.gallery img {
+  width: 100%;
+}
+/* active 사용해서 전환 (html) */
+.tabmenu > li.active > div {
+  display: block;
+}
+
+/* banner */
+.banner {
+  position: relative;
+  width: 400px;
+  height: 100%;
+  background-color: rgb(173, 217, 255);
+}
+.banner a {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+}
+.banner a img {
+  width: 100%;
+  height: 100%;
+}
+.banner span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 10px 40px;
+  font-size: 20px;
+  color: #fff;
+}
+
+/* shortcut - 바로가기 (다른 방법) */
+.shortcut {
+  position: relative;
+  width: 400px;
+  height: 100%;
+  background-color: aliceblue;
+}
+.shortcut a {
+  width: 100%;
+  height: 190px;
+  padding: 10px;
+  overflow: hidden;
+}
+.shortcut a img {
+  width: 100%;
+}
+.shortcut span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 10px 40px;
+  font-size: 20px;
+  color: #fff;
+}
+
+/* 푸터 */
+.footer {
+    display: flex;
+    width: 100%;
+    height: 100px;
+}
+/* 하단로고 */
+.footer-logo {
+    width: 200px;
+    padding: 30px 10px;
+    background-color: rgb(10, 45, 87);
+}
+.footer-logo img {
+    width: 100%;
+}
+/* 하단메뉴 */
+.bt-menu {
+    width: 1000px;
+    text-align: center;
+    background-color: #eee;
+}
+.btmenu-list {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 50px;
+    background-color: #fff;
+}
+/* 카피라이트 */
+.copy {
+    line-height: 50px;
+}

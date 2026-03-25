@@ -1,0 +1,261 @@
+@charset "utf-8";
+/* 기본 세팅 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #333;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: block;
+}
+img {
+  border: 0;
+  vertical-align: middle;
+}
+
+/* 전체 영역 */
+.wrap {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* 헤더 */
+.header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 100px;
+  background-color: rgb(255, 185, 94);
+}
+/* 로고 */
+.logo {
+  width: 200px;
+  height: 100%;
+  padding: 30px 10px;
+  background-color: rgb(255, 185, 94);
+}
+.logo a img {
+  width: 100%;
+}
+
+/* 메뉴 영역 */
+.menu {
+  position: relative;
+  width: calc(100% - 200px);
+}
+/* 메인메뉴 */
+.navi {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  right: 25px;
+  width: 500px;
+  background-color: rgb(255, 237, 213);
+}
+.navi > li {
+  position: relative;
+  width: calc(100% / 4);
+  text-align: center;
+}
+.navi > li > a {
+  padding: 10px;
+}
+.navi > li:hover > a {
+  background-color: rgb(239, 153, 42);
+  color: #fff;
+}
+
+/* 서브메뉴 */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 42.47px;
+  left: 0;
+  width: 100%;
+  background-color: rgb(255, 201, 131);
+  z-index: 2;
+}
+.submenu > li > a {
+  padding: 10px;
+}
+.submenu > li:hover > a {
+  background-color: rgb(255, 237, 213);
+}
+/* 서브 메뉴 배경 영역 */
+.sub-bg {
+  display: none;
+  position: absolute;
+  top: 43px;
+  right: -25px;
+  width: 1200px;
+  height: 150px;
+  background-color: rgb(255, 201, 131);
+  z-index: 1;
+}
+.navi:hover .submenu {
+  display: block;
+}
+.navi:hover .sub-bg {
+  display: block;
+}
+
+/* 이미지 슬라이드 */
+.img-slide {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+.img-slide a span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px 30px;
+  font-size: 24px;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.img-slide a img {
+  width: 100%;
+}
+
+/* 메인 */
+.main {
+  display: flex;
+  width: 100%;
+  height: 200px;
+}
+/* 공지사항 */
+.notice {
+  position: relative;
+  width: 400px;
+  height: 100%;
+  background-color: rgb(236, 189, 128);
+}
+.notice > a {
+  position: absolute;
+  top: 0px;
+  left: 10px;
+  padding: 8px 20px;
+  text-align: center;
+  background-color: rgb(251, 222, 183);
+}
+.notice > ul {
+  position: absolute;
+  top: 38.48px;
+  left: 0;
+  width: 100%;
+}
+.notice > ul > li > a {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background-color: rgb(251, 222, 183);
+}
+.notice > ul > li:nth-child(even) > a {
+  background-color: rgb(242, 192, 126);
+}
+
+.notice > ul > li > a:hover {
+  font-weight: bold;
+}
+
+/* 갤러리 */
+.gallery {
+  position: relative;
+  width: 400px;
+  height: 100%;
+  background-color: rgb(255, 237, 213);
+}
+.gallery > a {
+  position: absolute;
+  top: 0px;
+  left: 10px;
+  padding: 8px 20px;
+  text-align: center;
+  background-color: rgb(236, 189, 128);
+}
+.gallery > ul {
+  position: absolute;
+  top: 38.48px;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  gap: 10px;
+  width: 100%;
+}
+.gallery img {
+  width: 100%;
+}
+
+/* 바로가기 */
+.direct {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  overflow: hidden;
+}
+.direct a img {
+  width: 100%;
+  height: 100%;
+}
+.direct a span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px 30px;
+  font-size: 18px;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* 푸터 */
+.footer {
+  display: flex;
+  width: 100%;
+  height: 100px;
+}
+/* 메뉴, 카피 영역 */
+.footer1 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+/* 하단메뉴 */
+.footer-menu ul {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  width: 900px;
+  height: 50px;
+  background-color: rgb(208, 167, 113);
+}
+/* 카피라이터 */
+.copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+    height: 50px;
+    background-color: rgb(241, 194, 131);
+}
+/* 패밀리사이트 */
+.family ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 300px;
+  height: 100%;
+  background-color: rgb(207, 158, 93);
+}
